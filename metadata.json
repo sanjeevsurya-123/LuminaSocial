@@ -1,0 +1,8 @@
+{
+  "name": "Lumina Social",
+  "description": "A futuristic, black-themed social media platform with neon glows, AI-powered captioning, and smooth animations.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
